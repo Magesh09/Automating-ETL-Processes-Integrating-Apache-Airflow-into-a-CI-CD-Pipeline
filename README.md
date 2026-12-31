@@ -101,11 +101,11 @@ Before running the pipeline, you need to set up the necessary AWS services:
    ```bash
    aws configure
    ```   
-![Example Image](https://github.com/Magesh09/Automating-ETL-Processes-Integrating-Apache-Airflow-into-a-CI-CD-Pipeline/blob/main/images/AWS_cli_configure.PNG)
+
 
 2. Enter your **AWS Access Key ID**, **Secret Access Key**, **region**, and **output format** (e.g., `json`).
 
-![Example Image](https://github.com/Magesh09/Automating-ETL-Processes-Integrating-Apache-Airflow-into-a-CI-CD-Pipeline/blob/main/images/AWS_Key.PNG)
+
 
 ---
 
